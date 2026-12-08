@@ -220,3 +220,20 @@ table.tbl{border-collapse:collapse;width:100%;font-size:var(--text-sm);min-width
 .chart text{font-family:var(--font-body);font-size:13px;fill:#1D2421}
 .layout>*{min-width:0}
 .chart-scroll{overflow-x:auto}.chart-scroll .chart{min-width:560px}
+/* express track */
+.aside{position:static}
+.express-badge{display:inline-flex;align-items:center;gap:.4rem;margin:0 0 1rem .5rem;padding:.3rem .8rem;border-radius:999px;background:#FFF4D6;border:1px solid #F2B632;color:#5A3F00;font-size:var(--text-xs);font-weight:700;text-decoration:none}
+.express-badge:hover{color:#3D2B00;background:#FFEDB8}
+.eb-ico svg{width:18px;height:18px}
+.express{display:flex;gap:1rem;align-items:flex-start;background:#FFF8E6;border:1px solid #F2B632;border-inline-start:6px solid #F2B632;border-radius:var(--radius);padding:1.1rem 1.2rem}
+.express-ico{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:var(--shadow)}
+.express-ico svg{width:28px;height:28px}
+.express p{margin:0 0 .5rem}
+.express-h{font-family:var(--font-display);font-weight:700;color:var(--primary-dark)}
+.express .fine{font-size:var(--text-xs);color:var(--muted)}
+.express-lg{padding:1.6rem 1.8rem}
+.express-lg .express-ico{width:64px;height:64px}.express-lg .express-ico svg{width:40px;height:40px}
+.express-lg h2{margin-bottom:.4rem}
+.express-sec{padding-top:0}
+.btn-sm{padding:.45rem .9rem;font-size:var(--text-sm)}
+.btn-sm{white-space:nowrap}
