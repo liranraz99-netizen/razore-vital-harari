@@ -8,6 +8,6 @@
       var ok=f.querySelector('.form-ok');if(ok){ok.classList.add('show');ok.focus();}f.querySelectorAll('input,select,textarea,button').forEach(function(x){x.disabled=true;});});
   });
   var c=document.querySelector('.cookie');var k='vh_cookie_ok';
-  try{if(c&&!localStorage.getItem(k)){c.classList.add('show');}}catch(e){if(c)c.classList.add('show');}
-  var cb=document.querySelector('.cookie button');if(cb){cb.addEventListener('click',function(){try{localStorage.setItem(k,'1');}catch(e){}c.classList.remove('show');});}
+  if(c&&document.cookie.indexOf(k+'=1')<0){c.classList.add('show');}
+  var cb=document.querySelector('.cookie button');if(cb){cb.addEventListener('click',function(){document.cookie=k+'=1; max-age=31536000; path=/; SameSite=Lax';c.classList.remove('show');});}
 })();
