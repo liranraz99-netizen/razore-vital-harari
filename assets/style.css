@@ -237,3 +237,34 @@ table.tbl{border-collapse:collapse;width:100%;font-size:var(--text-sm);min-width
 .express-sec{padding-top:0}
 .btn-sm{padding:.45rem .9rem;font-size:var(--text-sm)}
 .btn-sm{white-space:nowrap}
+/* ===== Brand update: Razore report palette ===== */
+:root{--navy:#18214B;--navy-deep:#0A192E;--turq:#1FA8A0;--turq-soft:#E2F4F2;--bg:#F5F6F1;--font-display:"Heebo",system-ui,sans-serif}
+h1,h2,h3{color:var(--navy);font-weight:800}
+h3{font-weight:700}
+.groupbar{background:var(--navy)}
+.site-header{border-bottom:3px solid var(--turq)}
+.brand{gap:.75rem}
+.brand-logo{height:46px;width:auto}
+.brand-sub{font-size:.74rem;line-height:1.35;border-inline-start:2px solid var(--turq);padding-inline-start:.6rem}
+.brand-grp{color:var(--navy);font-weight:600}
+.main-nav a{color:var(--navy)}
+.hero .eyebrow{background:var(--turq-soft);color:var(--navy)}
+.steps li::before{background:var(--navy)}
+.card{border-top:3px solid transparent}
+a.card:hover{border-top-color:var(--turq)}
+.band{background:linear-gradient(120deg,var(--navy) 0%,#1F3A5F 100%)}
+.band p{color:#DCE3EF}
+.fields-strip{background:#fff;border-top:1px solid var(--line);padding:2rem 0 1.4rem;text-align:center}
+.fields-strip h2{font-size:var(--text-lg);margin:.8rem 0 1rem}
+.combined-logo{height:52px;width:auto;margin:0 auto}
+.fields-row{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.fields-row img{min-width:760px;width:100%;height:auto;margin:0 auto}
+.site-footer{background:var(--navy-deep)}
+.foot-logo{height:48px;width:auto;margin-bottom:.8rem}
+.rfigs{display:grid;gap:1rem;margin:1.2rem 0 .4rem}
+.rfigs.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rfig{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;box-shadow:var(--shadow)}
+.rfig img{width:100%;height:auto;border-radius:8px}
+.rfig figcaption{font-size:var(--text-xs);color:var(--muted);margin-top:.5rem}
+@media (max-width:640px){.rfigs.n2{grid-template-columns:1fr}.brand-logo{height:38px}.brand-sub{display:none}}
+.rfigs{align-items:start}
