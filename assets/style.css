@@ -1,3 +1,9 @@
+/* self-hosted Heebo (OFL) */
+@font-face{font-family:'Heebo';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/heebo-400.woff2) format('woff2')}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/heebo-500.woff2) format('woff2')}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/heebo-600.woff2) format('woff2')}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/heebo-700.woff2) format('woff2')}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/heebo-800.woff2) format('woff2')}
 /* ויטל הררי – קבוצת רזאור | shared group system, green accent */
 :root{
   --bg:#F7F6F2; --surface:#FFFFFF; --surface-2:#EEF1EA; --ink:#1D2421; --muted:#4F5A55; --line:#D9DDD6;
@@ -286,3 +292,22 @@ mark.ph{background:#FFF1B8;color:#5A3D00;border:1px dashed #B88A00;border-radius
 .table-wrap thead th{background:var(--navy);color:#fff}
 .table-wrap caption{text-align:start;font-weight:700;margin-bottom:.4rem}
 .cta-box a.btn-light{color:var(--navy);background:#fff}.cta-box a.btn-light:hover{background:#E8F6F5}
+
+
+/* legal identity block (compliance patch) */
+.legal-id{border-top:1px solid rgba(255,255,255,.28);margin-top:1.4rem;padding-top:1rem;font-size:.92rem;line-height:1.7;color:inherit}
+.legal-id p{margin:.1rem 0;color:inherit}
+.legal-id a{color:inherit;text-decoration:underline}
+.legal-id a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.consent{display:flex;gap:.6rem;align-items:flex-start;margin:.8rem 0;line-height:1.55}
+.consent input{margin-top:.3rem;flex:none;width:1.15rem;height:1.15rem}
+.consent label{display:inline;font-weight:400}
+.legal-page h2{margin-top:1.6em}
+.legal-page table{border-collapse:collapse;width:100%;margin:1rem 0}
+.legal-page th,.legal-page td{border:1px solid #c9ccc6;padding:.55rem .7rem;text-align:start;vertical-align:top}
+
+.media-list{list-style:none;padding:0;margin:1rem 0;display:grid;gap:1rem}
+.media-item{border:1px solid #d5d8d0;border-radius:12px;padding:1rem 1.2rem;background:#fff}
+.media-item p{margin:.25rem 0}
+.media-meta{font-size:.9rem;color:#4a524d}
+.main-nav a.nav-cta[aria-current="page"]{background:var(--primary-dark);color:#fff}

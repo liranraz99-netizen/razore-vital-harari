@@ -3,13 +3,19 @@
   if(btn&&nav){btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.focus();}});}
   // שליחת טופס פנייה דרך FormSubmit. הודעת הצלחה מוצגת רק אם השרת אישר את הקבלה.
-  var FS_URL='https://formsubmit.co/ajax/Liran@razore.co.il';
+  var FS_URL='https://formsubmit.co/ajax/475b3f586f0f0b23b7e3ad938a823eb4';
   function leadForm(f,showOk){
     var err=f.querySelector('.form-err');
     f.addEventListener('submit',function(e){e.preventDefault();
       if(!f.checkValidity()){f.reportValidity();return;}
       var hp=f.querySelector('[name="_honey"]');if(hp&&hp.value){return;}
-      var data={};new FormData(f).forEach(function(v,k){if(k!=='_honey'&&v!==''){data[k]=v;}});
+      var fi=f.querySelector('input[type="file"]'),fe=f.querySelector('.file-err');if(fe){fe.hidden=true;fe.textContent='';}
+      if(fi&&fi.files&&fi.files.length){var tot=0,q;for(q=0;q<fi.files.length;q++){tot+=fi.files[q].size;}
+        if(tot>10*1024*1024){if(fe){fe.textContent='הקבצים גדולים מדי ('+(tot/1048576).toFixed(1)+'MB). המגבלה היא 10MB בסך הכול. אפשר להקטין את הקבצים או להדביק קישור לכונן רשת בשדה שמתחת.';fe.hidden=false;fe.focus();}return;}
+        var nx=f.querySelector('[name="_next"]');if(nx){nx.value=new URL('thank-you.html',location.href).href;}
+        var sb=f.querySelector('button[type="submit"]');if(sb){sb.disabled=true;sb.setAttribute('aria-busy','true');}
+        f.submit();return;}
+      var data={};new FormData(f).forEach(function(v,k){if(k!=='_honey'&&v!==''&&typeof v==='string'){data[k]=v;}});
       data._subject='ליד חדש – ויטל הררי';data._cc='info@razore.co.il';data._template='table';data._captcha='false';data._honey='';data['עמוד']=location.href;
       var b=f.querySelector('button[type="submit"]');if(b){b.disabled=true;b.setAttribute('aria-busy','true');}
       if(err){err.hidden=true;}
