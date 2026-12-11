@@ -311,3 +311,13 @@ mark.ph{background:#FFF1B8;color:#5A3D00;border:1px dashed #B88A00;border-radius
 .media-item p{margin:.25rem 0}
 .media-meta{font-size:.9rem;color:#4a524d}
 .main-nav a.nav-cta[aria-current="page"]{background:var(--primary-dark);color:#fff}
+
+/* gov-resources */
+.gov-table-wrap{overflow-x:auto;margin:1.2rem 0;border:1px solid #c9ccc6;border-radius:8px}
+.gov-table{border-collapse:collapse;width:100%;min-width:720px;font-size:.95rem;background:#fff;color:#1a1a1a}
+.gov-table caption{text-align:right;font-weight:700;padding:.7rem .8rem;color:#1a1a1a}
+.gov-table th,.gov-table td{padding:.6rem .8rem;border-top:1px solid #dfe1dc;text-align:right;vertical-align:top}
+.gov-table thead th{background:#eef0ec;color:#1a1a1a}
+.gov-table tbody th{font-weight:600}
+.gov-note{background:#f3f4f2;color:#1a1a1a;border-inline-start:4px solid #1F6B4A;padding:.8rem 1rem;margin:1rem 0;border-radius:6px}
+.gov-src{margin-top:1.5rem;padding:1rem;background:#f3f4f2;color:#1a1a1a;border-radius:8px}
