@@ -401,6 +401,10 @@ a.lseo-card:hover,a.lseo-card:focus-visible{border-color:var(--lseo-accent);box-
 .lseo-fab>a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:46px;border-radius:10px;font-weight:700;text-decoration:none;white-space:nowrap;position:static!important;box-shadow:none!important;margin:0!important;inset:auto!important}
 .lseo-fab .lseo-fab-lead{background:#fff;color:#1a1a1a;border:2px solid currentColor}
 .lseo-fab .lseo-fab-call{background:#1a1a1a;color:#fff}
-body{padding-bottom:72px}.cookie,.cookie-banner,.cookiebar{bottom:76px!important}}
+body{padding-bottom:72px}}
+.lseo-trustline{margin:.75rem 0 0;font-size:.92rem;font-weight:600;opacity:.9}
+@media (max-width:760px){.cookie{inset-inline:0!important;bottom:var(--qa-fab-h,0px)!important;max-width:none!important;margin:0!important;border-radius:0!important;padding:.35rem .6rem!important;font-size:.72rem!important;line-height:1.35!important;box-shadow:0 -2px 10px rgba(0,0,0,.18)!important}
+.cookie.show{display:flex!important;align-items:center;gap:.5rem;flex-wrap:nowrap}.cookie p{margin:0!important;flex:1 1 auto}.cookie>div{display:flex!important;flex-direction:row!important;gap:.35rem;flex:none;margin:0!important}
+.cookie .btn,.cookie button{padding:.3rem .65rem!important;min-height:32px!important;font-size:.72rem!important;flex:none;white-space:nowrap}}
 
 /* lseo:end */
