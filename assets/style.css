@@ -322,6 +322,15 @@ mark.ph{background:#FFF1B8;color:#5A3D00;border:1px dashed #B88A00;border-radius
 .gov-note{background:#f3f4f2;color:#1a1a1a;border-inline-start:4px solid #1F6B4A;padding:.8rem 1rem;margin:1rem 0;border-radius:6px}
 .gov-src{margin-top:1.5rem;padding:1rem;background:#f3f4f2;color:#1a1a1a;border-radius:8px}
 
+
+/* lseo-video */
+.lseo-vid{margin:1.25rem 0}.lseo-vid-box{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#111;max-width:860px}
+.lseo-vid-box img,.lseo-vid-box iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.lseo-vid-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:.6rem;background:linear-gradient(0deg,rgba(0,0,0,.55),rgba(0,0,0,.1));border:0;color:#fff;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer}
+.lseo-vid-play span.ic{display:inline-flex;width:68px;height:68px;border-radius:50%;background:#c4302b;align-items:center;justify-content:center}
+.lseo-vid-play:focus-visible{outline:3px solid #ffbf47;outline-offset:-6px}
+.lseo-vid-meta{font-size:.92rem;margin-top:.5rem}
+
 /* lseo:start – שכבת SEO מקומי */
 :root{--lseo-accent:#1F6B4A;--lseo-ink:#1D2421;--lseo-muted:#4a5550;--lseo-tint:#EEF3EE;--lseo-line:#d5dbd6}
 a[href^="tel:"]{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
@@ -387,5 +396,11 @@ a.lseo-card:hover,a.lseo-card:focus-visible{border-color:var(--lseo-accent);box-
 .lseo-mega ul{list-style:none;margin:0;padding:0}
 .lseo-mega li{margin:.22rem 0;font-size:.93rem}
 .skip:focus,.skip:focus-visible{z-index:1000;outline:3px solid #fff;box-shadow:0 0 0 6px #000}
+.lseo-fab{display:none}
+@media (max-width:760px){.lseo-fab{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:70;gap:.5rem;padding:.5rem .75rem calc(.5rem + env(safe-area-inset-bottom));background:#fff;border-top:1px solid rgba(0,0,0,.12);box-shadow:0 -4px 16px rgba(0,0,0,.12)}
+.lseo-fab>a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:46px;border-radius:10px;font-weight:700;text-decoration:none;white-space:nowrap;position:static!important;box-shadow:none!important;margin:0!important;inset:auto!important}
+.lseo-fab .lseo-fab-lead{background:#fff;color:#1a1a1a;border:2px solid currentColor}
+.lseo-fab .lseo-fab-call{background:#1a1a1a;color:#fff}
+body{padding-bottom:72px}.cookie,.cookie-banner,.cookiebar{bottom:76px!important}}
 
 /* lseo:end */
